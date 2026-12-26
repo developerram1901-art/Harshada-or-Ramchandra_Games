@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CodeArena — Multiplayer Game Hub</title><link rel="stylesheet" href="/static/style.css">
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script></head>
+<body><div class="shell">
+<header><div class="logo">⚡ CodeArena</div><div class="tag">PLAY TOGETHER · LIVE MULTIPLAYER</div></header>
+<main>
+<section id="home" class="panel hero"><div><p class="eyebrow">12 MINI GAMES · ONE ROOM CODE</p><h1>Game on.<br><span>Together.</span></h1><p class="muted">Apna room banao, code share karo aur friends ke saath mobile ya laptop par live khelo.</p></div>
+<div class="joinbox"><label>Your nickname</label><input id="name" maxlength="18" placeholder="e.g. Rahul" value="Player">
+<button id="create" class="primary">＋ Create new room</button><div class="or">OR JOIN A ROOM</div><input id="roomInput" maxlength="5" placeholder="ROOM CODE" class="codeinput"><button id="join" class="secondary">Join room →</button><p id="homeError" class="error"></p></div></section>
+<section id="lobby" class="panel hidden"><div class="topline"><div><p class="eyebrow">YOUR PRIVATE ROOM</p><h2>Room <span id="roomCode" class="roomcode"></span></h2></div><button id="copy" class="secondary">Copy code</button></div><p class="muted">Ye code friends ko bhejo. Maximum 12 players.</p><div id="players" class="players"></div><h3>Choose a game</h3><div id="games" class="games"></div><button id="start" class="primary wide">Start selected game</button><p id="lobbyError" class="error"></p></section>
+<section id="play" class="panel hidden"><div class="topline"><div><p class="eyebrow">NOW PLAYING</p><h2 id="gameTitle">Game</h2></div><div class="roompill">ROOM <b id="playCode"></b></div></div><div id="scoreboard" class="scoreboard"></div><div id="gameArea" class="gamearea"></div><div class="playbottom"><button id="backLobby" class="secondary">← Lobby</button><button id="restart" class="secondary">↻ Play again</button></div><div class="chat"><h3>Room chat</h3><div id="messages" class="messages"></div><div class="chatrow"><input id="chatInput" placeholder="Say something…"><button id="sendChat" class="primary">Send</button></div></div></section>
+</main><footer>Made for friends · HTML + CSS + JavaScript + Python · Render ready</footer></div>
+<div id="toast" class="toast"></div><script src="/static/app.js"></script></body></html>
